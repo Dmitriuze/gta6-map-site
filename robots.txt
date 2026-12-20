@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 Clean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&yclid&gclid /
 
-Sitemap: https://dmitriuze.github.io/gta6-map-site/sitemap.xml
+Sitemap: https://leonida-map.ru/sitemap.xml
