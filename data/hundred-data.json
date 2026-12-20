@@ -1,0 +1,1655 @@
+{
+  "schemaVersion": 1,
+  "game": "GTA VI",
+  "title": "GTA VI — 100% Completion (A Long Road)",
+  "generatedAt": "2026-12-19",
+  "verifiedAt": "2026-12-19",
+  "checkboxName": "A Long Road (Gold trophy / 100G achievement)",
+  "objectiveStatement": "100% Completion / A Long Road. Чек-лист появляется после сюжета в Progress > Stats > 100% Completion; прогресс, сделанный ранее, учитывается; ничего не является пропускаемым навсегда.",
+  "disclaimer": "Неофициальный чек-лист по гайдам PowerPyx, Rock Paper Shotgun и Eurogamer. Веса строк в процентах в гайдах не опубликованы: прогресс считается по 35 требованиям, а не по официальному проценту игры.",
+  "sections": [
+    {
+      "id": "story",
+      "title": "Сюжет",
+      "subtitle": "Основная история, ограбления и денежные цели"
+    },
+    {
+      "id": "exploration",
+      "title": "Исследование",
+      "subtitle": "Коллекции, гонки, испытания и трюки"
+    },
+    {
+      "id": "discovery",
+      "title": "Открытия",
+      "subtitle": "Транспорт, оружие и животные"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "ST01",
+      "section": "story",
+      "title_ru": "Сюжет пройден",
+      "title_en": "Story Completion",
+      "target": {
+        "kind": "all",
+        "required": 91,
+        "total": 91,
+        "unit": "missions",
+        "label_ru": "91 основная миссия"
+      },
+      "details_ru": "Завершить все 91 основную миссию. Eurogamer разбивает их на 5 глав: 24 + 10 + 25 + 25 + 7 = 91. Чек-лист 100% открывается после сюжета (Progress > Stats > 100% Completion), но прогресс, сделанный во время сюжета, уже учитывается. Ничего не пропускается навсегда: после финала свободный режим открыт.",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "ST02",
+      "section": "story",
+      "title_ru": "100 опциональных задач",
+      "title_en": "100 Optional Tasks Completed",
+      "target": {
+        "kind": "at_least",
+        "required": 100,
+        "total": null,
+        "unit": "optional_tasks",
+        "label_ru": "любые 100+ опциональных дел"
+      },
+      "details_ru": "Нужно выполнить любые 100 опциональных задач. PowerPyx: сюда идут фиолетовые и чёрно-розовые иконки, каждая доставка Moses и Randy, Synthetic Labs для Tyrone, каждая Meditation (за обоих персонажей — +2), рыбалка Cal, задания Strangers & Freaks; всего, по оценке PowerPyx, «легко 200–300+». RPS/Eurogamer называют то же требование «100 optional tasks». Отдельные сюжетные опциональные задачи могут быть пропускаемыми, но это не важно — задач значительно больше 100.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "ST03",
+      "section": "story",
+      "title_ru": "Ограбления банд / незаконные операции",
+      "title_en": "Gang Operations Cleared",
+      "target": {
+        "kind": "all",
+        "required": 39,
+        "total": 39,
+        "unit": "operations",
+        "label_ru": "39 из 39"
+      },
+      "details_ru": "39 незаконных операций (жёлтые иконки), нужно зачистить все 39 и забрать все ключевые ценности в каждой. 19 из них отмечаются автоматически по мере сюжета. После респавна операцию можно пройти повторно, если забыли ценность.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "ST04",
+      "section": "story",
+      "title_ru": "Ограбления банков",
+      "title_en": "Bank Jobs Fully Completed",
+      "target": {
+        "kind": "all",
+        "required": 22,
+        "total": 22,
+        "unit": "bank_jobs",
+        "label_ru": "22 из 22"
+      },
+      "details_ru": "22 банка, все должны быть ограблены полностью: касса + сейф, а в больших банках ещё и хранилище. Открываются после Chapter 3 — Credit Check (Meet Raul's Crew); хранилища больших банков — после Chapter 4 optional That's Where The Money Is… (Wait at the Cafe).",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "ST05",
+      "section": "story",
+      "title_ru": "Микрокредиты (Payday Loans)",
+      "title_en": "Payday Loan Jobs Fully Completed",
+      "target": {
+        "kind": "all",
+        "required": 7,
+        "total": 7,
+        "unit": "jobs",
+        "label_ru": "7 из 7"
+      },
+      "details_ru": "7 точек Payday Loans; нужно полностью ограбить каждую: деньги из кассы + сейф в подсобке. Открываются после Chapter 3 — Credit Check.",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "ST06",
+      "section": "story",
+      "title_ru": "Ограбления ломбардов и ювелирных",
+      "title_en": "Smash 'N' Grabs Fully Completed",
+      "target": {
+        "kind": "at_least",
+        "required": 34,
+        "total": 35,
+        "unit": "shops",
+        "label_ru": "34 из 35"
+      },
+      "details_ru": "Smash 'N' Grabs — ломбарды (Pawn Shops, открываются после Chapter 2 Coffee Break) и ювелирные магазины (после Chapter 3 Yasmani's Jewelry Jobs). Всего 35, для 100% нужно 34; засчитывается полное ограбление с задней комнатой/сейфом.",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "ST07",
+      "section": "story",
+      "title_ru": "Ограбления магазинов (Stick Ups)",
+      "title_en": "Stick Ups Fully Completed",
+      "target": {
+        "kind": "at_least",
+        "required": 50,
+        "total": 91,
+        "unit": "stores",
+        "label_ru": "50 из 91"
+      },
+      "details_ru": "Мелкие ограбления 50 из 91 магазина: convenience stores, fast food, liquor stores. Нужно ограбить 50 разных магазинов; игра ведёт 91 засчитываемую точку. В RPS/PowerPyx подчёркивается, что 50 из 91 достаточно.",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "ST08",
+      "section": "story",
+      "title_ru": "Наркотики сданы скупщику на $100 000",
+      "title_en": "$100,000 Narcotics Fenced",
+      "target": {
+        "kind": "money_at_least",
+        "required": 100000,
+        "total": null,
+        "unit": "dollars",
+        "label_ru": "$100 000"
+      },
+      "details_ru": "Наркотики добываются в Gang Operations и Cocaine Flamingos; продать скупщику (Dunk/Tyrone/любой Fence) на сумму не менее $100 000. RPS/PowerPyx/Eurogamer называют одну сумму $100 000.",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "ST09",
+      "section": "story",
+      "title_ru": "Ювелирка сдана скупщику на $100 000",
+      "title_en": "$100,000 Jewelry Fenced",
+      "target": {
+        "kind": "money_at_least",
+        "required": 100000,
+        "total": null,
+        "unit": "dollars",
+        "label_ru": "$100 000"
+      },
+      "details_ru": "Ювелирные изделия из ювелирных магазинов и банковских ячеек; продать скупщику на $100 000+. Обычно достигается при ограблении всех нужных магазинов.",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "ST10",
+      "section": "story",
+      "title_ru": "Меченые купюры сданы на $250 000",
+      "title_en": "$250,000 Marked Bills Fenced",
+      "target": {
+        "kind": "money_at_least",
+        "required": 250000,
+        "total": null,
+        "unit": "dollars",
+        "label_ru": "$250 000"
+      },
+      "details_ru": "Меченые купюры из банков и Payday Loans; продать скупщику (лучше Yasmani) на сумму от $250 000. После Chapter 3 Credit Check открывается Dye Pack Jammer, без которого меченые купюры не сдать.",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "ST11",
+      "section": "story",
+      "title_ru": "Хранилища больших банков",
+      "title_en": "Vaults Hit",
+      "target": {
+        "kind": "all",
+        "required": 8,
+        "total": 8,
+        "unit": "vaults",
+        "label_ru": "8 из 8"
+      },
+      "details_ru": "8 хранилищ в 8 больших банках; нужно ограбить все 8. Открываются после Chapter 4 optional That's Where The Money Is… (Wait at the Cafe). Для полного зачёта банка хранилище нужно обязательно, иначе банк не считается завершённым.",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "ST12",
+      "section": "story",
+      "title_ru": "Транспорт сдан на $200 000",
+      "title_en": "$200,000 Vehicles Fenced",
+      "target": {
+        "kind": "money_at_least",
+        "required": 200000,
+        "total": null,
+        "unit": "dollars",
+        "label_ru": "$200 000"
+      },
+      "details_ru": "После Chapter 2 Moses (Take A Vehicle to Moses) можно сдавать машины Moses; после Chapter 3 — машины на Pay 'n' Spray и заказы Randy. Сумма $200 000 достигается сама во время цепочки Randy (около $35 000+ за спорткар).",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "EX01",
+      "section": "exploration",
+      "title_ru": "Наборы Кентона",
+      "title_en": "Kenton Sets Completed",
+      "target": {
+        "kind": "at_least",
+        "required": 5,
+        "total": 7,
+        "unit": "sets",
+        "label_ru": "5 из 7 наборов"
+      },
+      "details_ru": "Кентон (KR, Key Lento) после Chapter 1 Island Dreams выдаёт подводные погружения за сокровищами; всего 7 наборов/дайв-сайтов. Для 100% нужно завершить любые 5 из 7. PowerPyx: реквизит можно найти металлодетектором, сдавать Кентону; прогресс — Progress > Characters > Kenton Rees / Collections > Kenton's Treasures.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX02",
+      "section": "exploration",
+      "title_ru": "Наборы коллекционных карт",
+      "title_en": "Collectible Card Sets Found",
+      "target": {
+        "kind": "at_least",
+        "required": 15,
+        "total": 18,
+        "unit": "card_sets",
+        "label_ru": "15 из 18 наборов"
+      },
+      "details_ru": "18 наборов, всего 480 уникальных карт (в наборах по 18–36 карт). Для 100% нужно собрать все карты любых 15 наборов. Дубликаты и неполные наборы не дают зачёта. RPS и PowerPyx дают одинаковые 18 наборов / 480 карт; в нашем слое 18 категорий с суммой sourceProgressTotal = 480. Полная таблица наборов — data/reference/gta6-collectible-card-sets.json.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX03",
+      "section": "exploration",
+      "title_ru": "Сканирования WAiNK",
+      "title_en": "WAiNK Locations Scanned",
+      "target": {
+        "kind": "at_least",
+        "required": 100,
+        "total": 108,
+        "unit": "locations",
+        "label_ru": "любые 100 из 108"
+      },
+      "details_ru": "Сканировать 100 WAiNK-локаций с телефона (на ногах). PowerPyx: всего 108 в 5 категориях — 31 Landmark, 35 Curiosity, 23 Sculpture, 4 Peewees Billboard, 15 No Flusher Tag; засчитываются любые 100. RPS/Eurogamer/гайд PowerPyx дают цель 100.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX04",
+      "section": "exploration",
+      "title_ru": "Подводные открытия",
+      "title_en": "Underwater Discoveries Found",
+      "target": {
+        "kind": "all",
+        "required": 33,
+        "total": 33,
+        "unit": "discoveries",
+        "label_ru": "33 из 33"
+      },
+      "details_ru": "33 подводных открытия (затонувшие корабли и другие объекты). RPS, Eurogamer и PowerPyx дают 33/33 — это одно из немногих требований «всё до последнего».",
+      "proto_coverage": "full"
+    },
+    {
+      "id": "EX05",
+      "section": "exploration",
+      "title_ru": "Журналы, книги и комиксы",
+      "title_en": "Magazines, Books & Comics Found",
+      "target": {
+        "kind": "at_least",
+        "required": 30,
+        "total": 34,
+        "unit": "unique_items",
+        "label_ru": "30 из 34 уникальных"
+      },
+      "details_ru": "Нужно найти 30 из 34 уникальных предметов: 27 журналов/книг/комиксов + 7 Book Swaps = 34. Считаются только уникальные, дубликаты в других местах не дают зачёта. PowerPyx: «27 Magazines, Books & Comics» и 7 Book Swaps.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX06",
+      "section": "exploration",
+      "title_ru": "Медитации",
+      "title_en": "Meditation Spots Completed",
+      "target": {
+        "kind": "at_least",
+        "required": 15,
+        "total": 18,
+        "unit": "meditations",
+        "label_ru": "15 из 18"
+      },
+      "details_ru": "PowerPyx: 18 медитаций, засчитывается каждая медитация отдельного персонажа; в одном месте могут медитировать и Jason, и Lucia (+2). RPS: «Lucia and Jason can each meditate separately at the same Meditation Spot». Eurogamer: «всего одиннадцать мест медитации, но оба персонажа могут медитировать в большинстве из них → 18 медитаций». PowerPyx пишет «18 spots across 10 different locations» — в источниках расхождение 10 vs 11 физических мест; целевое 15/18 согласовано во всех трёх гайдах.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX07",
+      "section": "exploration",
+      "title_ru": "Кокаиновые фламинго",
+      "title_en": "Cocaine Flamingos Destroyed",
+      "target": {
+        "kind": "at_least",
+        "required": 100,
+        "total": 125,
+        "unit": "flamingos",
+        "label_ru": "100 из 125"
+      },
+      "details_ru": "Всего 125 розовых фламинго с чёрно-белым клювом; нужно застрелить любые 100. Они роняют кокаин (можно сдавать скупщику). Декоративные фламинго с жёлто-чёрным клювом не считаются.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX08",
+      "section": "exploration",
+      "title_ru": "Уникальные плейлисты",
+      "title_en": "Unique Playlists Completed",
+      "target": {
+        "kind": "all",
+        "required": 2,
+        "total": 2,
+        "unit": "playlists",
+        "label_ru": "2 из 2"
+      },
+      "details_ru": "2 уникальных плейлиста, оба обязательны; открываются сканированием постеров (WAiNK). RPS/Eurogamer/PowerPyx дают 2/2. PowerPyx: «There are 2 Unique Playlists and you need all of them».",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX09",
+      "section": "exploration",
+      "title_ru": "Открытые стили",
+      "title_en": "Discovered Styles",
+      "target": {
+        "kind": "at_least",
+        "required": 70,
+        "total": 79,
+        "unit": "styles",
+        "label_ru": "70 из 79"
+      },
+      "details_ru": "PowerPyx: 79 стилей = 13 Jason’s Magazine Styles + 15 Lucia’s Magazine Styles + 17 Magazine Tattoos + 34 Luxury Watches; нужно любые 70. RPS/Eurogamer дают цель 70/79; RPS перечисляет четыре категории.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX10",
+      "section": "exploration",
+      "title_ru": "Победы в уникальных гонках",
+      "title_en": "Unique Races Won",
+      "target": {
+        "kind": "at_least",
+        "required": 30,
+        "total": 40,
+        "unit": "races",
+        "label_ru": "30 из 40"
+      },
+      "details_ru": "40 уникальных гонок (синие иконки, открываются в радиусе ~100 м); нужно выиграть любые 30. Отслеживание: Progress > Activities > Racing; RPS/Eurogamer/PowerPyx дают 30/40. Не путать с 13 Race Challenges (отдельная строка).",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "EX11",
+      "section": "exploration",
+      "title_ru": "Золотые медали Race Challenges",
+      "title_en": "Race Challenge Gold Medals",
+      "target": {
+        "kind": "at_least",
+        "required": 10,
+        "total": 13,
+        "unit": "gold_medals",
+        "label_ru": "10 из 13"
+      },
+      "details_ru": "13 Race Challenges; за каждую можно получить бронзу/серебро/золото. Для 100% нужны любые 10 золотых медалей. Это отдельная строка от 30/40 уникальных гонок.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX12",
+      "section": "exploration",
+      "title_ru": "Золотые медали стрельбищ",
+      "title_en": "Shooting Range Gold Medals",
+      "target": {
+        "kind": "all",
+        "required": 42,
+        "total": 42,
+        "unit": "gold_medals",
+        "label_ru": "42 из 42 золотых"
+      },
+      "details_ru": "42 золотые медали в двух стрельбищах: Griffin Shooting Range (6 испытаний с 3 уровнями/медалями = 18 золотых) и Rodgers Ranch (6 испытаний с 4 уровнями = 24 золотых); 18+24=42. RPS/Eurogamer/PowerPyx дают 42/42.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX13",
+      "section": "exploration",
+      "title_ru": "Сыграно в видеоигры",
+      "title_en": "Video Games Played",
+      "target": {
+        "kind": "all",
+        "required": 4,
+        "total": 4,
+        "unit": "games",
+        "label_ru": "4 из 4"
+      },
+      "details_ru": "4 видеоигры: 3 можно запустить на приставке у телевизора дома, 4-я — Bang for Your Buck — только в аркадном автомате (например, Rusty Anchor). Достаточно просто начать игру и выйти; проходить не нужно. RPS/Eurogamer/PowerPyx дают 4/4.",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "EX14",
+      "section": "exploration",
+      "title_ru": "Победы над соперниками в бильярд",
+      "title_en": "Pool Opponents Defeated",
+      "target": {
+        "kind": "at_least",
+        "required": 5,
+        "total": 7,
+        "unit": "opponents",
+        "label_ru": "5 из 7"
+      },
+      "details_ru": "7 соперников в бильярд (в барах/тавернах/кафе); нужно победить любых 5. RPS/Eurogamer/PowerPyx дают 5/7. Это не 49 столов, а 7 конкретных соперников.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX15",
+      "section": "exploration",
+      "title_ru": "Сыграно в мини-гольф",
+      "title_en": "Mini Golf Locations Played",
+      "target": {
+        "kind": "at_least",
+        "required": 2,
+        "total": 3,
+        "unit": "courses",
+        "label_ru": "2 из 3"
+      },
+      "details_ru": "Три мини-гольф-клуба: Dino Golf Challenge, Frontier Adventure Golf, King Gator Adventure Golf; нужно сыграть в любых двух. Обычные гольф-клубы (2 больших поля) в эту строку не входят. RPS/Eurogamer/PowerPyx дают 2/3.",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "EX16",
+      "section": "exploration",
+      "title_ru": "Баскетбольные кольца",
+      "title_en": "Basketball Hoops",
+      "target": {
+        "kind": "at_least",
+        "required": 90,
+        "total": 100,
+        "unit": "hoops",
+        "label_ru": "90 из 100"
+      },
+      "details_ru": "В игре 100 баскетбольных колец; нужно забросить мяч в любые 90 разных колец. Повторные попадания в одно кольцо не считаются. RPS/Eurogamer/PowerPyx дают 90/100.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX17",
+      "section": "exploration",
+      "title_ru": "Временные испытания дронов Top Fun",
+      "title_en": "Drone Time Trials Completed",
+      "target": {
+        "kind": "all",
+        "required": 42,
+        "total": 42,
+        "unit": "time_trials",
+        "label_ru": "42 из 42"
+      },
+      "details_ru": "42 испытания на 14 локациях Top Fun Drone Races (по 3 уровня на локацию). PowerPyx: на первых двух испытаниях нужно уложиться в par time, третье достаточно просто завершить (не обязательно в par); для 100% засчитываются все 42. RPS/Eurogamer/PowerPyx дают 42/42.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX18",
+      "section": "exploration",
+      "title_ru": "Трюки (Stunts)",
+      "title_en": "Stunts Completed",
+      "target": {
+        "kind": "at_least",
+        "required": 300,
+        "total": 397,
+        "unit": "stunts",
+        "label_ru": "300 из 397"
+      },
+      "details_ru": "397 трюков четырёх типов: 130 Stunt Jumps + 202 Under the Bridges + 40 Knife Flights + 25 Base Jumps = 397. Для 100% нужно выполнить любые 300, можно смешивать типы (PowerPyx советует мосты). RPS/Eurogamer/PowerPyx дают 300/397.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "EX19",
+      "section": "exploration",
+      "title_ru": "Испытания (Challenges)",
+      "title_en": "Challenges Completed",
+      "target": {
+        "kind": "at_least",
+        "required": 70,
+        "total": 80,
+        "unit": "challenges",
+        "label_ru": "70 из 80"
+      },
+      "details_ru": "80 испытаний в 8 категориях по 10: Combat (Боевые), Criminal (Криминальные), Exploration (Исследовательские), Fitness (Фитнес), Shopping (Шопинг), Sports (Спортивные), Survival (Выживание), Vehicle (Транспортные). Для 100% нужны любые 70; RPS/Eurogamer/PowerPyx дают 70/80. Полный список 80 названий и условий на русском сохранён в data/reference/gta6-80-challenges.json (источник — Игромания, 19.11.2026).",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "EX20",
+      "section": "exploration",
+      "title_ru": "Целевые колоды Брета (Bret’s Target Decks)",
+      "title_en": "Bret’s Target Decks",
+      "target": {
+        "kind": "all",
+        "required": 15,
+        "total": 15,
+        "unit": "target_decks",
+        "label_ru": "15 из 15"
+      },
+      "details_ru": "15 охотничьих заданий (Target Decks) Брета Фогеля; доступны только Jason после Chapter 2 Coffee Break. Нужно выполнить все 15, приносить животных Брету; в награду даётся винтовка Killtelligence SM-69. PowerPyx: 15 hunting quests, RPS/Eurogamer: 15/15.",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "DI01",
+      "section": "discovery",
+      "title_ru": "Базовые модели транспорта",
+      "title_en": "Base Model Vehicles Scanned",
+      "target": {
+        "kind": "at_least",
+        "required": 200,
+        "total": 277,
+        "unit": "base_models",
+        "label_ru": "200 из 277 базовых моделей"
+      },
+      "details_ru": "Сканировать WAiNK-приложением любые 200 из 277 базовых моделей транспорта. 280 Standout-машин (уникальные машины в фиксированных местах) в счёт не входят; PowerPyx отдельно отмечает, что сканировать нужно базовые модели, включая лодки и самолёты, в разных регионах. RPS/Eurogamer/PowerPyx дают 200/277.",
+      "proto_coverage": "missing"
+    },
+    {
+      "id": "DI02",
+      "section": "discovery",
+      "title_ru": "Стандартное оружие",
+      "title_en": "Standard Issue Weapons Found",
+      "target": {
+        "kind": "at_least",
+        "required": 50,
+        "total": 66,
+        "unit": "weapons",
+        "label_ru": "50 из 66"
+      },
+      "details_ru": "66 единиц стандартного оружия: 53 guns + 9 melee + 4 explosives. Нужно найти/держать в руках любые 50; покупать не обязательно — можно подобрать у врагов. RPS/Eurogamer/PowerPyx дают 50/66, PowerPyx даёт разбивку 53+9+4.",
+      "proto_coverage": "partial"
+    },
+    {
+      "id": "DI03",
+      "section": "discovery",
+      "title_ru": "Изученные животные",
+      "title_en": "Animals Studied",
+      "target": {
+        "kind": "at_least",
+        "required": 100,
+        "total": 255,
+        "unit": "animals",
+        "label_ru": "100 из 255"
+      },
+      "details_ru": "Через бинокль изучить любые 100 из 255 животных; каждая порода собак и кошек считается отдельно, рыбы и птицы тоже считаются. Не нужно убивать/свежевать для этой строки (охота нужна только для Bret’s Target Decks). RPS/Eurogamer/PowerPyx дают 100/255.",
+      "proto_coverage": "missing"
+    }
+  ],
+  "story": {
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Just Like Paradise",
+        "missions": [
+          {
+            "id": "ST01:1:1",
+            "number": 1,
+            "title": "Prologue"
+          },
+          {
+            "id": "ST01:1:2",
+            "number": 2,
+            "title": "Gone Fishing"
+          },
+          {
+            "id": "ST01:1:3",
+            "number": 3,
+            "title": "Pick Up Another Gun"
+          },
+          {
+            "id": "ST01:1:4",
+            "number": 4,
+            "title": "Unwanted Attention"
+          },
+          {
+            "id": "ST01:1:5",
+            "number": 5,
+            "title": "Pipework"
+          },
+          {
+            "id": "ST01:1:6",
+            "number": 6,
+            "title": "Fix Your Car"
+          },
+          {
+            "id": "ST01:1:7",
+            "number": 7,
+            "title": "Lab Fees"
+          },
+          {
+            "id": "ST01:1:8",
+            "number": 8,
+            "title": "Hey Arnold!"
+          },
+          {
+            "id": "ST01:1:9",
+            "number": 9,
+            "title": "Island Dreams"
+          },
+          {
+            "id": "ST01:1:10",
+            "number": 10,
+            "title": "Feng Shui"
+          },
+          {
+            "id": "ST01:1:11",
+            "number": 11,
+            "title": "Lucia's Release"
+          },
+          {
+            "id": "ST01:1:12",
+            "number": 12,
+            "title": "Coming Home"
+          },
+          {
+            "id": "ST01:1:13",
+            "number": 13,
+            "title": "Get A Bank Account"
+          },
+          {
+            "id": "ST01:1:14",
+            "number": 14,
+            "title": "Donnie's Packages"
+          },
+          {
+            "id": "ST01:1:15",
+            "number": 15,
+            "title": "Down to Earth"
+          },
+          {
+            "id": "ST01:1:16",
+            "number": 16,
+            "title": "Clear Skies"
+          },
+          {
+            "id": "ST01:1:17",
+            "number": 17,
+            "title": "Building A Life"
+          },
+          {
+            "id": "ST01:1:18",
+            "number": 18,
+            "title": "Day Release"
+          },
+          {
+            "id": "ST01:1:19",
+            "number": 19,
+            "title": "Swamped"
+          },
+          {
+            "id": "ST01:1:20",
+            "number": 20,
+            "title": "Don Gone"
+          },
+          {
+            "id": "ST01:1:21",
+            "number": 21,
+            "title": "Recalibration"
+          },
+          {
+            "id": "ST01:1:22",
+            "number": 22,
+            "title": "Tourist Trap"
+          },
+          {
+            "id": "ST01:1:23",
+            "number": 23,
+            "title": "Home Sweet Home"
+          },
+          {
+            "id": "ST01:1:24",
+            "number": 24,
+            "title": "Discharge Time"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Paradise Lost",
+        "missions": [
+          {
+            "id": "ST01:2:1",
+            "number": 1,
+            "title": "Just Moved In"
+          },
+          {
+            "id": "ST01:2:2",
+            "number": 2,
+            "title": "Girl's Trip"
+          },
+          {
+            "id": "ST01:2:3",
+            "number": 3,
+            "title": "Moses"
+          },
+          {
+            "id": "ST01:2:4",
+            "number": 4,
+            "title": "Ambulance Chaser"
+          },
+          {
+            "id": "ST01:2:5",
+            "number": 5,
+            "title": "Slam Dunk"
+          },
+          {
+            "id": "ST01:2:6",
+            "number": 6,
+            "title": "Breakfast Run"
+          },
+          {
+            "id": "ST01:2:7",
+            "number": 7,
+            "title": "Coffee Break"
+          },
+          {
+            "id": "ST01:2:8",
+            "number": 8,
+            "title": "Afternoon Delight"
+          },
+          {
+            "id": "ST01:2:9",
+            "number": 9,
+            "title": "Checking Out"
+          },
+          {
+            "id": "ST01:2:10",
+            "number": 10,
+            "title": "Welcome to Vice City"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Tits, Ass, Drug Money",
+        "missions": [
+          {
+            "id": "ST01:3:1",
+            "number": 1,
+            "title": "Dealer's Choice"
+          },
+          {
+            "id": "ST01:3:2",
+            "number": 2,
+            "title": "Meet the Heders"
+          },
+          {
+            "id": "ST01:3:3",
+            "number": 3,
+            "title": "Dubious Provenance"
+          },
+          {
+            "id": "ST01:3:4",
+            "number": 4,
+            "title": "Miami Knows Best"
+          },
+          {
+            "id": "ST01:3:5",
+            "number": 5,
+            "title": "South Leonida Real Estate"
+          },
+          {
+            "id": "ST01:3:6",
+            "number": 6,
+            "title": "Tyrone"
+          },
+          {
+            "id": "ST01:3:7",
+            "number": 7,
+            "title": "Here, Kitty Kitty"
+          },
+          {
+            "id": "ST01:3:8",
+            "number": 8,
+            "title": "Kitty Litter Labs"
+          },
+          {
+            "id": "ST01:3:9",
+            "number": 9,
+            "title": "Car Service"
+          },
+          {
+            "id": "ST01:3:10",
+            "number": 10,
+            "title": "Top Billing"
+          },
+          {
+            "id": "ST01:3:11",
+            "number": 11,
+            "title": "Boobie Time"
+          },
+          {
+            "id": "ST01:3:12",
+            "number": 12,
+            "title": "First Impressions"
+          },
+          {
+            "id": "ST01:3:13",
+            "number": 13,
+            "title": "Crosstown Traffic"
+          },
+          {
+            "id": "ST01:3:14",
+            "number": 14,
+            "title": "Credit Check"
+          },
+          {
+            "id": "ST01:3:15",
+            "number": 15,
+            "title": "Randy: Zorruso theft"
+          },
+          {
+            "id": "ST01:3:16",
+            "number": 16,
+            "title": "Sinfrontera National Bank"
+          },
+          {
+            "id": "ST01:3:17",
+            "number": 17,
+            "title": "Security Expert"
+          },
+          {
+            "id": "ST01:3:18",
+            "number": 18,
+            "title": "Ride or Die"
+          },
+          {
+            "id": "ST01:3:19",
+            "number": 19,
+            "title": "Company Property"
+          },
+          {
+            "id": "ST01:3:20",
+            "number": 20,
+            "title": "The Missing Link"
+          },
+          {
+            "id": "ST01:3:21",
+            "number": 21,
+            "title": "Safe Word"
+          },
+          {
+            "id": "ST01:3:22",
+            "number": 22,
+            "title": "Cooties"
+          },
+          {
+            "id": "ST01:3:23",
+            "number": 23,
+            "title": "Bricked Up"
+          },
+          {
+            "id": "ST01:3:24",
+            "number": 24,
+            "title": "Hidden Charges"
+          },
+          {
+            "id": "ST01:3:25",
+            "number": 25,
+            "title": "The Cartel Heist"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Vice City, Baby",
+        "missions": [
+          {
+            "id": "ST01:4:1",
+            "number": 1,
+            "title": "Ocean Beach"
+          },
+          {
+            "id": "ST01:4:2",
+            "number": 2,
+            "title": "Another Life"
+          },
+          {
+            "id": "ST01:4:3",
+            "number": 3,
+            "title": "Company Cars"
+          },
+          {
+            "id": "ST01:4:4",
+            "number": 4,
+            "title": "Lawyer Time"
+          },
+          {
+            "id": "ST01:4:5",
+            "number": 5,
+            "title": "Party Hard"
+          },
+          {
+            "id": "ST01:4:6",
+            "number": 6,
+            "title": "Heavy Lifting"
+          },
+          {
+            "id": "ST01:4:7",
+            "number": 7,
+            "title": "Photo/Shoot"
+          },
+          {
+            "id": "ST01:4:8",
+            "number": 8,
+            "title": "Making Gainz"
+          },
+          {
+            "id": "ST01:4:9",
+            "number": 9,
+            "title": "Watch It"
+          },
+          {
+            "id": "ST01:4:10",
+            "number": 10,
+            "title": "Cash Injections"
+          },
+          {
+            "id": "ST01:4:11",
+            "number": 11,
+            "title": "Amateur Hour"
+          },
+          {
+            "id": "ST01:4:12",
+            "number": 12,
+            "title": "Dirty Work"
+          },
+          {
+            "id": "ST01:4:13",
+            "number": 13,
+            "title": "Too Much Baggage"
+          },
+          {
+            "id": "ST01:4:14",
+            "number": 14,
+            "title": "Adventures in Babysitting"
+          },
+          {
+            "id": "ST01:4:15",
+            "number": 15,
+            "title": "Fresh Evidence"
+          },
+          {
+            "id": "ST01:4:16",
+            "number": 16,
+            "title": "Power Play"
+          },
+          {
+            "id": "ST01:4:17",
+            "number": 17,
+            "title": "Child's Play"
+          },
+          {
+            "id": "ST01:4:18",
+            "number": 18,
+            "title": "Headliners"
+          },
+          {
+            "id": "ST01:4:19",
+            "number": 19,
+            "title": "Close Surveillance"
+          },
+          {
+            "id": "ST01:4:20",
+            "number": 20,
+            "title": "Delivery Method"
+          },
+          {
+            "id": "ST01:4:21",
+            "number": 21,
+            "title": "Team Building"
+          },
+          {
+            "id": "ST01:4:22",
+            "number": 22,
+            "title": "Fully Catered"
+          },
+          {
+            "id": "ST01:4:23",
+            "number": 23,
+            "title": "VCIA Takedown"
+          },
+          {
+            "id": "ST01:4:24",
+            "number": 24,
+            "title": "Sunset"
+          },
+          {
+            "id": "ST01:4:25",
+            "number": 25,
+            "title": "Starting From Zero"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Top of the World, Ma",
+        "missions": [
+          {
+            "id": "ST01:5:1",
+            "number": 1,
+            "title": "Bird in the Hand"
+          },
+          {
+            "id": "ST01:5:2",
+            "number": 2,
+            "title": "Taking Liberties"
+          },
+          {
+            "id": "ST01:5:3",
+            "number": 3,
+            "title": "VC Baby"
+          },
+          {
+            "id": "ST01:5:4",
+            "number": 4,
+            "title": "Doggie Bag"
+          },
+          {
+            "id": "ST01:5:5",
+            "number": 5,
+            "title": "Operation Savage Glory"
+          },
+          {
+            "id": "ST01:5:6",
+            "number": 6,
+            "title": "Protective Custody"
+          },
+          {
+            "id": "ST01:5:7",
+            "number": 7,
+            "title": "The End of the Road"
+          }
+        ]
+      }
+    ]
+  },
+  "challenges": {
+    "categories": [
+      {
+        "key": "combat",
+        "title_ru": "Боевые",
+        "items": [
+          {
+            "id": "EX19:combat:0",
+            "name": "Скорость убивает",
+            "condition": "убить трёх врагов за 30 секунд."
+          },
+          {
+            "id": "EX19:combat:1",
+            "name": "Ближний бой",
+            "condition": "одолеть — убить или вывести из строя — пятерых врагов с помощью оружия ближнего боя, не погибнув."
+          },
+          {
+            "id": "EX19:combat:2",
+            "name": "Взрывное сражение",
+            "condition": "убить или ранить троих врагов одним взрывом."
+          },
+          {
+            "id": "EX19:combat:3",
+            "name": "В яблочко",
+            "condition": "убить четверых врагов выстрелами в голову за одно применение концентрации."
+          },
+          {
+            "id": "EX19:combat:4",
+            "name": "Проехал мимо",
+            "condition": "убить пятерых врагов за одну минуту, не выходя из машины."
+          },
+          {
+            "id": "EX19:combat:5",
+            "name": "Незаметная снайперская стрельба",
+            "condition": "убить семерых ничего не подозревающих врагов из снайперской винтовки с оптическим прицелом, не погибнув и не попав под арест."
+          },
+          {
+            "id": "EX19:combat:6",
+            "name": "Поджигатель",
+            "condition": "убить или ранить пятерых врагов огненным уроном за 15 секунд."
+          },
+          {
+            "id": "EX19:combat:7",
+            "name": "В яблочко из револьвера",
+            "condition": "убить шестерых врагов выстрелами в голову из револьвера, не перезаряжаясь и не меняя оружие."
+          },
+          {
+            "id": "EX19:combat:8",
+            "name": "Снайпер с дальней дистанции",
+            "condition": "убить троих врагов менее чем за 10 секунд из снайперской винтовки с расстояния не менее 300 футов."
+          },
+          {
+            "id": "EX19:combat:9",
+            "name": "Взрывчатка",
+            "condition": "убить или ранить восьмерых врагов с помощью взрывчатки за 20 секунд, не получив урона."
+          }
+        ]
+      },
+      {
+        "key": "criminal",
+        "title_ru": "Криминальные",
+        "items": [
+          {
+            "id": "EX19:criminal:0",
+            "name": "Грабитель",
+            "condition": "ограбить пятерых пешеходов."
+          },
+          {
+            "id": "EX19:criminal:1",
+            "name": "Вооружённый грабёж",
+            "condition": "ограбить три магазина за день, не погибнув и не попав под арест."
+          },
+          {
+            "id": "EX19:criminal:2",
+            "name": "Угон",
+            "condition": "угнать три машины и отвезти их на автомойку, не погибнув и не попав под арест."
+          },
+          {
+            "id": "EX19:criminal:3",
+            "name": "Серийный грабитель",
+            "condition": "украсть 500 долларов у пешеходов за один день, не погибнув и не попав под арест."
+          },
+          {
+            "id": "EX19:criminal:4",
+            "name": "Угон полицейской машины",
+            "condition": "поддерживать высокий уровень розыска на протяжении пяти минут, находясь в угнанной полицейской машине."
+          },
+          {
+            "id": "EX19:criminal:5",
+            "name": "Кража полицейского оружия",
+            "condition": "украсть оружие из багажников пяти полицейских машин, не погибнув и не попав под арест."
+          },
+          {
+            "id": "EX19:criminal:6",
+            "name": "Афера с ограблениями",
+            "condition": "ограбить по два магазина в каждом из пяти округов Леониды менее чем за 20 минут, не погибнув и не попав под арест."
+          },
+          {
+            "id": "EX19:criminal:7",
+            "name": "Полицейская эвакуация",
+            "condition": "отбуксировать полицейскую машину с сотрудниками полиции внутри на расстояние одной мили, не останавливаясь."
+          },
+          {
+            "id": "EX19:criminal:8",
+            "name": "Серийный угонщик",
+            "condition": "перекрасить угнанные автомобили десяти разных производителей менее чем за 30 минут, не погибнув и не попав под арест."
+          },
+          {
+            "id": "EX19:criminal:9",
+            "name": "Профессиональный угонщик",
+            "condition": "заработать 100 тысяч долларов за один день, продавая угнанные автомобили любому скупщику краденого или в автомастерскую, не погибнув и не попав под арест."
+          }
+        ]
+      },
+      {
+        "key": "exploration",
+        "title_ru": "Исследовательские",
+        "items": [
+          {
+            "id": "EX19:exploration:0",
+            "name": "Места WAiNK",
+            "condition": "отсканировать любые четыре достопримечательности, диковины или скульптуры с помощью WAiNK."
+          },
+          {
+            "id": "EX19:exploration:1",
+            "name": "Небоскрёбы",
+            "condition": "подняться на самую высокую точку одного из пяти самых высоких небоскрёбов Вайс-Дейл."
+          },
+          {
+            "id": "EX19:exploration:2",
+            "name": "Коллекционные карты",
+            "condition": "отыскать по три карты в каждом из пяти округов."
+          },
+          {
+            "id": "EX19:exploration:3",
+            "name": "Энциклопедия",
+            "condition": "изучить 100 животных, транспортных средств и единиц оружия."
+          },
+          {
+            "id": "EX19:exploration:4",
+            "name": "Подводные открытия",
+            "condition": "отыскать любые 25 необычных объектов на морском дне."
+          },
+          {
+            "id": "EX19:exploration:5",
+            "name": "Железнодорожный тур",
+            "condition": "проехать на поезде как минимум одну милю в каждом из пяти округов за один день."
+          },
+          {
+            "id": "EX19:exploration:6",
+            "name": "Затонувшие сокровища",
+            "condition": "найти 85 подводных сокровищ."
+          },
+          {
+            "id": "EX19:exploration:7",
+            "name": "Обломки из чёрной дыры",
+            "condition": "отыскать все 11 затонувших кораблей."
+          },
+          {
+            "id": "EX19:exploration:8",
+            "name": "Путешествие на авто",
+            "condition": "проехать по всем городам и посёлкам Леониды на машине за один день, выходя из неё только на заправках."
+          },
+          {
+            "id": "EX19:exploration:9",
+            "name": "Вертолётные площадки",
+            "condition": "облететь все 41 вертолётную площадку в Вайс-Сити и Вайс-Бич менее чем за 10 минут, не поднимаясь выше 100 футов."
+          }
+        ]
+      },
+      {
+        "key": "fitness",
+        "title_ru": "Фитнес",
+        "items": [
+          {
+            "id": "EX19:fitness:0",
+            "name": "Член спортзала",
+            "condition": "стать членом любого спортзала."
+          },
+          {
+            "id": "EX19:fitness:1",
+            "name": "Пешая прогулка",
+            "condition": "пройти пешком пять миль за день."
+          },
+          {
+            "id": "EX19:fitness:2",
+            "name": "Профессиональный велосипедист",
+            "condition": "проехать 15 миль на велосипеде за день."
+          },
+          {
+            "id": "EX19:fitness:3",
+            "name": "Профессиональный пловец",
+            "condition": "проплыть три мили за день."
+          },
+          {
+            "id": "EX19:fitness:4",
+            "name": "Сбалансированная тренировка",
+            "condition": "воспользоваться всеми типами тренажёров за день."
+          },
+          {
+            "id": "EX19:fitness:5",
+            "name": "Силовой режим",
+            "condition": "поддерживать уровень силы у Джейсона и Лусии в течение пяти дней подряд."
+          },
+          {
+            "id": "EX19:fitness:6",
+            "name": "Кардио",
+            "condition": "поддерживать уровень кардио у Джейсона и Лусии в течение пяти дней."
+          },
+          {
+            "id": "EX19:fitness:7",
+            "name": "Убывающие пески",
+            "condition": "пройти пешком от ворот пирса The Tip до пляжа Waning Sands менее чем за 13 минут, не получив урона."
+          },
+          {
+            "id": "EX19:fitness:8",
+            "name": "Заплыв Тексесты",
+            "condition": "доплыть от острова Старфиш до Tequesta Retreat менее чем за 15 минут."
+          },
+          {
+            "id": "EX19:fitness:9",
+            "name": "Саутвиндский велотренажёр",
+            "condition": "проехать на велосипеде от Williams Guest House в Грейсоне до Chicky’s Tiki Bar в Саутвинде за 22 минуты, ни разу не упав."
+          }
+        ]
+      },
+      {
+        "key": "shopping",
+        "title_ru": "Шопинг",
+        "items": [
+          {
+            "id": "EX19:shopping:0",
+            "name": "Модификатор машин",
+            "condition": "внести пять изменений в машину в тюнинг-ателье."
+          },
+          {
+            "id": "EX19:shopping:1",
+            "name": "Бакалейщик",
+            "condition": "потратить более 250 долларов за день в продуктовых магазинах или алкомаркетах."
+          },
+          {
+            "id": "EX19:shopping:2",
+            "name": "Вооружён до зубов",
+            "condition": "купить три пистолета и винтовки в Ammu-Nation."
+          },
+          {
+            "id": "EX19:shopping:3",
+            "name": "Ухоженный",
+            "condition": "потратить более 1000 долларов в парикмахерских, салонах красоты и других подобных заведениях."
+          },
+          {
+            "id": "EX19:shopping:4",
+            "name": "Вооружён со стилем",
+            "condition": "приобрести косметические улучшения для пяти пистолетов и винтовок в Ammu-Nation."
+          },
+          {
+            "id": "EX19:shopping:5",
+            "name": "Одет с иголочки",
+            "condition": "потратить более 5000 долларов на одежду."
+          },
+          {
+            "id": "EX19:shopping:6",
+            "name": "Тачку на прокачку",
+            "condition": "потратить более 20 тысяч долларов в магазине автомобильных модификаций."
+          },
+          {
+            "id": "EX19:shopping:7",
+            "name": "Тяжеловооружённый",
+            "condition": "потратить более 50 тысяч долларов в Ammu-Nation."
+          },
+          {
+            "id": "EX19:shopping:8",
+            "name": "Серьёзный моддер",
+            "condition": "потратить более 125 тысяч долларов на автомобильные модификации."
+          },
+          {
+            "id": "EX19:shopping:9",
+            "name": "Подушка безопасности",
+            "condition": "внести более 1,5 млн долларов на свой счёт в Buckme."
+          }
+        ]
+      },
+      {
+        "key": "sports",
+        "title_ru": "Спортивные",
+        "items": [
+          {
+            "id": "EX19:sports:0",
+            "name": "Начинающий баскетболист",
+            "condition": "забить мяч в три разных баскетбольных кольца за один день."
+          },
+          {
+            "id": "EX19:sports:1",
+            "name": "Начинающий гольфист",
+            "condition": "пройти 18 лунок на полях King Gator или Frontier Adventure Golf менее чем за 30 минут, завершив игру с результатом не более трёх ударов ниже пара."
+          },
+          {
+            "id": "EX19:sports:2",
+            "name": "Баскетбольная серия",
+            "condition": "забить десять мячей в баскетболе менее чем за две минуты."
+          },
+          {
+            "id": "EX19:sports:3",
+            "name": "Бильярдная серия",
+            "condition": "выиграть партию в бильярд в трёх разных местах за один день, не проигрывая и не сдаваясь."
+          },
+          {
+            "id": "EX19:sports:4",
+            "name": "Баскетбольный тур",
+            "condition": "забить по одному мячу в каждом округе."
+          },
+          {
+            "id": "EX19:sports:5",
+            "name": "Профессиональный гольфист",
+            "condition": "пройти 18 лунок на полях King Gator или Frontier Adventure Golf за один день, завершив игру с результатом не выше пара."
+          },
+          {
+            "id": "EX19:sports:6",
+            "name": "Тройной банк",
+            "condition": "забить шар в бильярде так, чтобы перед попаданием биток отскочил от трёх бортов."
+          },
+          {
+            "id": "EX19:sports:7",
+            "name": "Профессиональный баскетболист",
+            "condition": "забить мяч в каждое из 100 баскетбольных колец в Леониде."
+          },
+          {
+            "id": "EX19:sports:8",
+            "name": "Взрыв восьмого шара",
+            "condition": "выиграть партию в бильярд, забив восьмёрку первым же ударом."
+          },
+          {
+            "id": "EX19:sports:9",
+            "name": "Двойной удар в лунку с первого раза",
+            "condition": "дважды подряд попасть в лунку с первого удара в рамках одной игры на любом поле для гольфа."
+          }
+        ]
+      },
+      {
+        "key": "survival",
+        "title_ru": "Выживание",
+        "items": [
+          {
+            "id": "EX19:survival:0",
+            "name": "Убийца аллигаторов",
+            "condition": "убить трёх диких аллигаторов."
+          },
+          {
+            "id": "EX19:survival:1",
+            "name": "Большая рыба",
+            "condition": "поймать рыбу весом не менее 20 фунтов."
+          },
+          {
+            "id": "EX19:survival:2",
+            "name": "Меткий стрелок",
+            "condition": "заработать медали на обоих стрельбищах за один день."
+          },
+          {
+            "id": "EX19:survival:3",
+            "name": "Улов дня",
+            "condition": "за один день поймать по три рыбы на каждый тип приманки."
+          },
+          {
+            "id": "EX19:survival:4",
+            "name": "Зоолог",
+            "condition": "изучить 20 видов животных."
+          },
+          {
+            "id": "EX19:survival:5",
+            "name": "Рыбак",
+            "condition": "поймать четыре разных вида рыб менее чем за шесть минут."
+          },
+          {
+            "id": "EX19:survival:6",
+            "name": "Профессиональный стрелок",
+            "condition": "завоевать золотую медаль в мастерском испытании, пройдя три разных этапа стрельбища подряд, не проигрывая и не сходя с дистанции."
+          },
+          {
+            "id": "EX19:survival:7",
+            "name": "Охотничий марафон",
+            "condition": "убить кабана, гремучую змею и пантеру менее чем за 15 минут, не получив урона от врагов или животных."
+          },
+          {
+            "id": "EX19:survival:8",
+            "name": "Профессиональный рыбак",
+            "condition": "поймать все виды рыб."
+          },
+          {
+            "id": "EX19:survival:9",
+            "name": "Профессиональный охотник",
+            "condition": "убить всех восьмерых уникальных животных."
+          }
+        ]
+      },
+      {
+        "key": "vehicle",
+        "title_ru": "Транспортные",
+        "items": [
+          {
+            "id": "EX19:vehicle:0",
+            "name": "Обнаружение транспорта",
+            "condition": "осмотреть или найти шесть разных транспортных средств."
+          },
+          {
+            "id": "EX19:vehicle:1",
+            "name": "На одном колесе",
+            "condition": "проехать на заднем колесе не менее четверти мили."
+          },
+          {
+            "id": "EX19:vehicle:2",
+            "name": "Победная серия",
+            "condition": "занять первое место в трёх гонках, используя маслкар, спортивный автомобиль и суперкар."
+          },
+          {
+            "id": "EX19:vehicle:3",
+            "name": "Ограниченная скорость",
+            "condition": "поддерживать скорость более 100 миль в час на протяжении двух миль."
+          },
+          {
+            "id": "EX19:vehicle:4",
+            "name": "Прыжок с разводного моста",
+            "condition": "трижды перепрыгнуть через разводной мост, каждый раз пролетая не менее 100 футов, не выходя из машины между прыжками."
+          },
+          {
+            "id": "EX19:vehicle:5",
+            "name": "Максимальная скорость",
+            "condition": "разогнаться до 175 миль в час на машине, грузовике или мотоцикле."
+          },
+          {
+            "id": "EX19:vehicle:6",
+            "name": "Посадка на поезд",
+            "condition": "посадить самолёт на крышу движущегося поезда, не разбив его."
+          },
+          {
+            "id": "EX19:vehicle:7",
+            "name": "Прыжок в океанариум",
+            "condition": "выпрыгнуть из самолёта на высоте не менее полумили и приземлиться в бассейн с косатками или дельфинами в океанариуме Вайс-Сити, оставшись в живых."
+          },
+          {
+            "id": "EX19:vehicle:8",
+            "name": "Победитель ралли",
+            "condition": "за один день победить три раза подряд в гонках на трассах Thrillbilly Mud Club, Gellhorn International Raceway и Boone Speedway, не сходя с дистанции и не перезапуская гонки."
+          },
+          {
+            "id": "EX19:vehicle:9",
+            "name": "Прыжок на поезд",
+            "condition": "дважды за 20 минут прыгнуть на мотоцикле с высоты не менее 75 футов и оба раза приземлиться на движущийся поезд."
+          }
+        ]
+      }
+    ]
+  },
+  "cardSets": [
+    {
+      "key": "native_cards_amhero",
+      "title_ru": "Правое Крыло: герой Америки",
+      "title_en": "Right Wing: America's Hero",
+      "required_cards": 36,
+      "visible_markers": 37
+    },
+    {
+      "key": "native_cards_bywrestling",
+      "title_ru": "Дворовый рестлинг",
+      "title_en": "Backyard Wrestling",
+      "required_cards": 12,
+      "visible_markers": 12
+    },
+    {
+      "key": "native_cards_clubfutbol",
+      "title_ru": "Vice City Club de Fútbol",
+      "title_en": "Vice City Club de Fútbol",
+      "required_cards": 30,
+      "visible_markers": 30
+    },
+    {
+      "key": "native_cards_corkers",
+      "title_ru": "Los Santos Corkers",
+      "title_en": "Los Santos Corkers",
+      "required_cards": 24,
+      "visible_markers": 24
+    },
+    {
+      "key": "native_cards_delights",
+      "title_ru": "Звезды «Восторга»",
+      "title_en": "Delights",
+      "required_cards": 18,
+      "visible_markers": 18
+    },
+    {
+      "key": "native_cards_eduni",
+      "title_ru": "Вселенная ED Comics",
+      "title_en": "ED Comics Universe",
+      "required_cards": 36,
+      "visible_markers": 36
+    },
+    {
+      "key": "native_cards_flamingos",
+      "title_ru": "Vice City Flamingos",
+      "title_en": "Vice City Flamingos",
+      "required_cards": 24,
+      "visible_markers": 24
+    },
+    {
+      "key": "native_cards_hooker",
+      "title_ru": "Следующая американская топ-шлюха",
+      "title_en": "America's Next Top Hooker",
+      "required_cards": 24,
+      "visible_markers": 25
+    },
+    {
+      "key": "native_cards_jack_of_hearts",
+      "title_ru": "Звезды «Червового валета»",
+      "title_en": "Jack of Hearts",
+      "required_cards": 36,
+      "visible_markers": 36
+    },
+    {
+      "key": "native_cards_manatees",
+      "title_ru": "Vice City Manatees",
+      "title_en": "Vice City Manatees",
+      "required_cards": 24,
+      "visible_markers": 24
+    },
+    {
+      "key": "native_cards_narcos",
+      "title_ru": "Vice City Narcos",
+      "title_en": "Vice City Narcos",
+      "required_cards": 24,
+      "visible_markers": 24
+    },
+    {
+      "key": "native_cards_nine1nine",
+      "title_ru": "Звезды NINE1NINE",
+      "title_en": "Nine1Nine",
+      "required_cards": 36,
+      "visible_markers": 36
+    },
+    {
+      "key": "native_cards_panic",
+      "title_ru": "Los Santos Panic",
+      "title_en": "Los Santos Panic",
+      "required_cards": 24,
+      "visible_markers": 24
+    },
+    {
+      "key": "native_cards_penetrators",
+      "title_ru": "Liberty City Penetrators",
+      "title_en": "Liberty City Penetrators",
+      "required_cards": 24,
+      "visible_markers": 24
+    },
+    {
+      "key": "native_cards_pounders",
+      "title_ru": "Los Santos Pounders",
+      "title_en": "Los Santos Pounders",
+      "required_cards": 24,
+      "visible_markers": 24
+    },
+    {
+      "key": "native_cards_ratface",
+      "title_ru": "Легенды о Крысоморде",
+      "title_en": "The Legends of Ratface",
+      "required_cards": 36,
+      "visible_markers": 36
+    },
+    {
+      "key": "native_cards_swingers",
+      "title_ru": "Liberty City Swingers",
+      "title_en": "Liberty City Swingers",
+      "required_cards": 24,
+      "visible_markers": 24
+    },
+    {
+      "key": "native_cards_wrath",
+      "title_ru": "Liberty City Wrath",
+      "title_en": "Liberty City Wrath",
+      "required_cards": 24,
+      "visible_markers": 24
+    }
+  ],
+  "sources": [
+    {
+      "title": "GTA 6 100% Completion Checklist: All requirements",
+      "publisher": "Rock Paper Shotgun",
+      "url": "https://www.rockpapershotgun.com/gta-6-100-percent-completion",
+      "published": "2026-11-18"
+    },
+    {
+      "title": "GTA 6: 100 Prozent Guide – Alle Aufgaben für die „A Long Road“-Trophäe",
+      "publisher": "Eurogamer.de",
+      "url": "https://www.eurogamer.de/gta-6-100-prozent-guide",
+      "published": "2026-12-15"
+    },
+    {
+      "title": "GTA 6 100% Completion Checklist & Guide",
+      "publisher": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+      "published": "2026-11-18"
+    },
+    {
+      "title": "GTA 6 main missions list in order, and how many missions are there?",
+      "publisher": "Eurogamer.net",
+      "url": "https://www.eurogamer.net/all-main-story-missions-chapters-gta-6",
+      "published": "2026-11-26"
+    },
+    {
+      "title": "GTA 6 — все 80 испытаний и условия их выполнения",
+      "publisher": "Игромания",
+      "url": "https://www.igromania.ru/article/34402/gta-6-vse-ispyitaniya-i-kak-ih-vyipolnit/",
+      "published": "2026-11-19"
+    }
+  ]
+}
