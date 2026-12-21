@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="l-sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd15c"/>
+      <stop offset=".52" stop-color="#ff9f5a"/>
+      <stop offset="1" stop-color="#ff5d8f"/>
+    </linearGradient>
+    <linearGradient id="l-sea" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#35d6c1"/>
+      <stop offset="1" stop-color="#62f2d1"/>
+    </linearGradient>
+    <linearGradient id="l-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5d8f"/>
+      <stop offset=".5" stop-color="#ffd15c"/>
+      <stop offset="1" stop-color="#62f2d1"/>
+    </linearGradient>
+    <clipPath id="l-clip"><rect width="64" height="64" rx="16"/></clipPath>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#17111d"/>
+  <g clip-path="url(#l-clip)">
+    <circle cx="32" cy="27" r="13" fill="url(#l-sun)"/>
+    <path d="M0 27h64" stroke="#fff8ea" stroke-opacity=".88" stroke-width="2"/>
+    <path d="M6 38c7-5 12 4 20-1s13 5 32-2v24H6z" fill="url(#l-sea)"/>
+    <path d="M6 46c8-4 14 4 23 0s16 4 29-1" fill="none" stroke="#17111d" stroke-opacity=".28" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="url(#l-edge)" stroke-width="1.5" opacity=".8"/>
+</svg>
